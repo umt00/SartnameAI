@@ -123,6 +123,9 @@ SartnameAI/
     └── test_pipeline.py            # PDF dönüşüm ve pipeline testleri
 ```
 
+> **Not:** Üretici ürün PDF'leri (datasheet) telif hakkı nedeniyle repoda yer almaz. Pipeline'ı denemek için kendi PDF'lerinizi `1_incoming_pdfs/` klasörüne koyun. Eşleştirici ve şartname üretici, `data/catalogs/` altındaki normalize edilmiş Excel kataloglarıyla doğrudan çalışır.
+
+
 ---
 
 ## ⚡ Hızlı Başlangıç
